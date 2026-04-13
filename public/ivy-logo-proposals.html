@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ivy Logo Proposals</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #1A1916;
+    color: #E0DED6;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    padding: 24px;
+  }
+  h1 { text-align: center; color: #C4622D; font-size: 28px; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: #6B6860; font-size: 14px; margin-bottom: 40px; }
+  .proposal {
+    background: #FAFAF7;
+    border-radius: 16px;
+    padding: 40px;
+    margin-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .proposal-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #C4622D;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+  }
+  .proposal-desc {
+    font-size: 14px;
+    color: #6B6860;
+    text-align: center;
+    max-width: 500px;
+    margin-top: 16px;
+    line-height: 1.5;
+  }
+  .logos-row {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .logo-variant {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo-variant span {
+    font-size: 11px;
+    color: #6B6860;
+  }
+  .dark-bg {
+    background: #1A1916;
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .light-bg {
+    background: #F2F0EA;
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .accent-bg {
+    background: #C4622D;
+    border-radius: 12px;
+    padding: 24px;
+  }
+  
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+  }
+  @keyframes reactor-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .reactor-spin {
+    animation: reactor-spin 8s linear infinite;
+    transform-origin: center;
+  }
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+</style>
+</head>
+<body>
+
+<h1>Ivy — Logo Proposals</h1>
+<p class="subtitle">3 concepts · Terracotta + Cyan Arc Reactor · Android Agent Identity</p>
+
+<!-- ============================================ -->
+<!-- PROPOSAL 1: Arc Reactor Wordmark -->
+<!-- ============================================ -->
+<div class="proposal">
+  <div class="proposal-label">Concept 1 — Arc Reactor Wordmark</div>
+  <div class="logos-row">
+    <div class="logo-variant">
+      <div class="dark-bg">
+        <svg width="240" height="80" viewBox="0 0 240 80">
+          <!-- Arc Reactor icon -->
+          <g transform="translate(40, 40)">
+            <!-- Outer ring -->
+            <circle cx="0" cy="0" r="28" fill="none" stroke="#C4622D" stroke-width="2.5"/>
+            <!-- Inner ring -->
+            <circle cx="0" cy="0" r="20" fill="none" stroke="#C4622D" stroke-width="1.5" opacity="0.5"/>
+            <!-- Triangle frame -->
+            <circle cx="0" cy="0" r="12" fill="none" stroke="#00D4FF" stroke-width="1.5" class="reactor-spin" style="transform-origin: 0 0"/>
+            <!-- Center dot -->
+            <circle cx="0" cy="0" r="4" fill="#00D4FF" class="pulse-glow"/>
+            <!-- Segments -->
+            <line x1="0" y1="-28" x2="0" y2="-20" stroke="#C4622D" stroke-width="1.5"/>
+            <line x1="24.25" y1="14" x2="17.32" y2="10" stroke="#C4622D" stroke-width="1.5"/>
+            <line x1="-24.25" y1="14" x2="-17.32" y2="10" stroke="#C4622D" stroke-width="1.5"/>
+            <!-- I dot replaced by reactor -->
+          </g>
+          <!-- "I" is the arc reactor, "VY" text -->
+          <text x="80" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#1A1916" letter-spacing="-1">
+            <tspan fill="transparent">I</tspan>vy
+          </text>
+          <!-- The I is the reactor icon above -->
+          <text x="72" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#1A1916" letter-spacing="-1">
+            vy
+          </text>
+        </svg>
+      </div>
+      <span>On dark</span>
+    </div>
+    <div class="logo-variant">
+      <div class="light-bg">
+        <svg width="240" height="80" viewBox="0 0 240 80">
+          <g transform="translate(40, 40)">
+            <circle cx="0" cy="0" r="28" fill="none" stroke="#C4622D" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="20" fill="none" stroke="#C4622D" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="0" cy="0" r="12" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="4" fill="#00D4FF"/>
+            <line x1="0" y1="-28" x2="0" y2="-20" stroke="#C4622D" stroke-width="1.5"/>
+            <line x1="24.25" y1="14" x2="17.32" y2="10" stroke="#C4622D" stroke-width="1.5"/>
+            <line x1="-24.25" y1="14" x2="-17.32" y2="10" stroke="#C4622D" stroke-width="1.5"/>
+          </g>
+          <text x="72" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#1A1916" letter-spacing="-1">vy</text>
+        </svg>
+      </div>
+      <span>On light</span>
+    </div>
+    <div class="logo-variant">
+      <div class="accent-bg">
+        <svg width="240" height="80" viewBox="0 0 240 80">
+          <g transform="translate(40, 40)">
+            <circle cx="0" cy="0" r="28" fill="none" stroke="#FAFAF7" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="20" fill="none" stroke="#FAFAF7" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="0" cy="0" r="12" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="4" fill="#00D4FF"/>
+            <line x1="0" y1="-28" x2="0" y2="-20" stroke="#FAFAF7" stroke-width="1.5"/>
+            <line x1="24.25" y1="14" x2="17.32" y2="10" stroke="#FAFAF7" stroke-width="1.5"/>
+            <line x1="-24.25" y1="14" x2="-17.32" y2="10" stroke="#FAFAF7" stroke-width="1.5"/>
+          </g>
+          <text x="72" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#FAFAF7" letter-spacing="-1">vy</text>
+        </svg>
+      </div>
+      <span>On terracotta</span>
+    </div>
+  </div>
+  <p class="proposal-desc">Le « I » est remplacé par l'arc reactor — le cœur du bot Ironman. Serif élégant, le réacteur pulse en cyan. Identité agent = énergie.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- PROPOSAL 2: Shield Visor Mark -->
+<!-- ============================================ -->
+<div class="proposal">
+  <div class="proposal-label">Concept 2 — Shield Visor Mark</div>
+  <div class="logos-row">
+    <div class="logo-variant">
+      <div class="dark-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <!-- Shield visor icon -->
+          <g transform="translate(32, 40)">
+            <!-- Shield outline -->
+            <path d="M0,-28 L22,-18 L22,8 L0,28 L-22,8 L-22,-18 Z" fill="none" stroke="#C4622D" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- Visor slit -->
+            <path d="M-12,-6 Q0,-14 12,-6 L10,0 Q0,-6 -10,0 Z" fill="#00D4FF" opacity="0.9"/>
+            <!-- Inner glow line -->
+            <path d="M-14,4 L14,4" stroke="#00D4FF" stroke-width="1" opacity="0.4"/>
+          </g>
+          <!-- Text -->
+          <text x="66" y="30" font-family="'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="700" fill="#1A1916" letter-spacing="4">IVY</text>
+          <text x="66" y="50" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400" fill="#6B6860" letter-spacing="6">AGENT</text>
+        </svg>
+      </div>
+      <span>On dark</span>
+    </div>
+    <div class="logo-variant">
+      <div class="light-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <g transform="translate(32, 40)">
+            <path d="M0,-28 L22,-18 L22,8 L0,28 L-22,8 L-22,-18 Z" fill="none" stroke="#C4622D" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M-12,-6 Q0,-14 12,-6 L10,0 Q0,-6 -10,0 Z" fill="#00D4FF" opacity="0.9"/>
+            <path d="M-14,4 L14,4" stroke="#00D4FF" stroke-width="1" opacity="0.4"/>
+          </g>
+          <text x="66" y="30" font-family="'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="700" fill="#1A1916" letter-spacing="4">IVY</text>
+          <text x="66" y="50" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400" fill="#6B6860" letter-spacing="6">AGENT</text>
+        </svg>
+      </div>
+      <span>On light</span>
+    </div>
+    <div class="logo-variant">
+      <div class="accent-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <g transform="translate(32, 40)">
+            <path d="M0,-28 L22,-18 L22,8 L0,28 L-22,8 L-22,-18 Z" fill="none" stroke="#FAFAF7" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M-12,-6 Q0,-14 12,-6 L10,0 Q0,-6 -10,0 Z" fill="#00D4FF" opacity="0.9"/>
+            <path d="M-14,4 L14,4" stroke="#00D4FF" stroke-width="1" opacity="0.4"/>
+          </g>
+          <text x="66" y="30" font-family="'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="700" fill="#FAFAF7" letter-spacing="4">IVY</text>
+          <text x="66" y="50" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400" fill="rgba(250,250,247,0.6)" letter-spacing="6">AGENT</text>
+        </svg>
+      </div>
+      <span>On terracotta</span>
+    </div>
+  </div>
+  <p class="proposal-desc">Bouclier hexagonal inspiré du visor Ironman + fente cyan HUD. Typographie sans-serif large tracking, sous-titre « AGENT ». Look tech, défense, Android.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- PROPOSAL 3: Leaf + Circuit -->
+<!-- ============================================ -->
+<div class="proposal">
+  <div class="proposal-label">Concept 3 — Ivy Leaf + Circuit</div>
+  <div class="logos-row">
+    <div class="logo-variant">
+      <div class="dark-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <!-- Ivy leaf with circuit veins -->
+          <g transform="translate(36, 40)">
+            <!-- Leaf outline -->
+            <path d="M0,-30 Q20,-20 16,0 Q8,20 0,30 Q-8,20 -16,0 Q-20,-20 0,-30 Z" fill="#C4622D" opacity="0.15" stroke="#C4622D" stroke-width="2"/>
+            <!-- Circuit veins -->
+            <line x1="0" y1="-22" x2="0" y2="20" stroke="#00D4FF" stroke-width="1.5" opacity="0.8"/>
+            <line x1="0" y1="-10" x2="10" y2="-4" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="0" x2="-10" y2="6" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="8" x2="8" y2="12" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <!-- Node dots -->
+            <circle cx="0" cy="-22" r="2.5" fill="#00D4FF"/>
+            <circle cx="10" cy="-4" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="-10" cy="6" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="8" cy="12" r="2" fill="#00D4FF" opacity="0.7"/>
+          </g>
+          <!-- Text -->
+          <text x="68" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#1A1916">Ivy</text>
+          <text x="68" y="54" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6B6860" letter-spacing="3">NATIVE AGENT</text>
+        </svg>
+      </div>
+      <span>On dark</span>
+    </div>
+    <div class="logo-variant">
+      <div class="light-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <g transform="translate(36, 40)">
+            <path d="M0,-30 Q20,-20 16,0 Q8,20 0,30 Q-8,20 -16,0 Q-20,-20 0,-30 Z" fill="#C4622D" opacity="0.1" stroke="#C4622D" stroke-width="2"/>
+            <line x1="0" y1="-22" x2="0" y2="20" stroke="#00D4FF" stroke-width="1.5" opacity="0.8"/>
+            <line x1="0" y1="-10" x2="10" y2="-4" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="0" x2="-10" y2="6" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="8" x2="8" y2="12" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <circle cx="0" cy="-22" r="2.5" fill="#00D4FF"/>
+            <circle cx="10" cy="-4" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="-10" cy="6" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="8" cy="12" r="2" fill="#00D4FF" opacity="0.7"/>
+          </g>
+          <text x="68" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#1A1916">Ivy</text>
+          <text x="68" y="54" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6B6860" letter-spacing="3">NATIVE AGENT</text>
+        </svg>
+      </div>
+      <span>On light</span>
+    </div>
+    <div class="logo-variant">
+      <div class="accent-bg">
+        <svg width="280" height="80" viewBox="0 0 280 80">
+          <g transform="translate(36, 40)">
+            <path d="M0,-30 Q20,-20 16,0 Q8,20 0,30 Q-8,20 -16,0 Q-20,-20 0,-30 Z" fill="rgba(250,250,247,0.15)" stroke="#FAFAF7" stroke-width="2"/>
+            <line x1="0" y1="-22" x2="0" y2="20" stroke="#00D4FF" stroke-width="1.5" opacity="0.8"/>
+            <line x1="0" y1="-10" x2="10" y2="-4" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="0" x2="-10" y2="6" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <line x1="0" y1="8" x2="8" y2="12" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+            <circle cx="0" cy="-22" r="2.5" fill="#00D4FF"/>
+            <circle cx="10" cy="-4" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="-10" cy="6" r="2" fill="#00D4FF" opacity="0.7"/>
+            <circle cx="8" cy="12" r="2" fill="#00D4FF" opacity="0.7"/>
+          </g>
+          <text x="68" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#FAFAF7">Ivy</text>
+          <text x="68" y="54" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="400" fill="rgba(250,250,247,0.6)" letter-spacing="3">NATIVE AGENT</text>
+        </svg>
+      </div>
+      <span>On terracotta</span>
+    </div>
+  </div>
+  <p class="proposal-desc">Feuille de lierre (jeu de mot « Ivy ») avec nervures en circuit imprimé cyan. Nature + technologie. Serif pour l'élégance, sous-titre sans-serif pour le côté tech.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- ICON ONLY VARIANTS -->
+<!-- ============================================ -->
+<div class="proposal" style="background: #1A1916;">
+  <div class="proposal-label" style="color: #00D4FF;">App Icon Variants (512×512 ready)</div>
+  <div class="logos-row">
+    <!-- Concept 1 icon -->
+    <div class="logo-variant">
+      <svg width="120" height="120" viewBox="0 0 120 120">
+        <rect width="120" height="120" rx="28" fill="#1A1916"/>
+        <g transform="translate(60, 52)">
+          <circle cx="0" cy="0" r="32" fill="none" stroke="#C4622D" stroke-width="3"/>
+          <circle cx="0" cy="0" r="23" fill="none" stroke="#C4622D" stroke-width="1.5" opacity="0.4"/>
+          <circle cx="0" cy="0" r="14" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="5" fill="#00D4FF"/>
+          <line x1="0" y1="-32" x2="0" y2="-23" stroke="#C4622D" stroke-width="2"/>
+          <line x1="27.7" y1="16" x2="19.9" y2="11.5" stroke="#C4622D" stroke-width="2"/>
+          <line x1="-27.7" y1="16" x2="-19.9" y2="11.5" stroke="#C4622D" stroke-width="2"/>
+        </g>
+        <text x="60" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#FAFAF7" letter-spacing="2">Ivy</text>
+      </svg>
+      <span style="color:#6B6860">Arc Reactor</span>
+    </div>
+    <!-- Concept 2 icon -->
+    <div class="logo-variant">
+      <svg width="120" height="120" viewBox="0 0 120 120">
+        <rect width="120" height="120" rx="28" fill="#C4622D"/>
+        <g transform="translate(60, 55)">
+          <path d="M0,-32 L26,-20 L26,10 L0,32 L-26,10 L-26,-20 Z" fill="none" stroke="#FAFAF7" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M-14,-8 Q0,-16 14,-8 L12,2 Q0,-4 -12,2 Z" fill="#00D4FF" opacity="0.9"/>
+          <line x1="-16" y1="6" x2="16" y2="6" stroke="#00D4FF" stroke-width="1.5" opacity="0.4"/>
+        </g>
+      </svg>
+      <span style="color:#6B6860">Shield Visor</span>
+    </div>
+    <!-- Concept 3 icon -->
+    <div class="logo-variant">
+      <svg width="120" height="120" viewBox="0 0 120 120">
+        <rect width="120" height="120" rx="28" fill="#FAFAF7"/>
+        <g transform="translate(60, 52)">
+          <path d="M0,-34 Q24,-22 18,0 Q10,24 0,34 Q-10,24 -18,0 Q-24,-22 0,-34 Z" fill="#C4622D" opacity="0.12" stroke="#C4622D" stroke-width="2.5"/>
+          <line x1="0" y1="-26" x2="0" y2="24" stroke="#00D4FF" stroke-width="2" opacity="0.8"/>
+          <line x1="0" y1="-12" x2="12" y2="-5" stroke="#00D4FF" stroke-width="1.2" opacity="0.5"/>
+          <line x1="0" y1="2" x2="-12" y2="8" stroke="#00D4FF" stroke-width="1.2" opacity="0.5"/>
+          <line x1="0" y1="14" x2="10" y2="18" stroke="#00D4FF" stroke-width="1.2" opacity="0.5"/>
+          <circle cx="0" cy="-26" r="3" fill="#00D4FF"/>
+          <circle cx="12" cy="-5" r="2.5" fill="#00D4FF" opacity="0.7"/>
+          <circle cx="-12" cy="8" r="2.5" fill="#00D4FF" opacity="0.7"/>
+          <circle cx="10" cy="18" r="2.5" fill="#00D4FF" opacity="0.7"/>
+        </g>
+        <text x="60" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1A1916">Ivy</text>
+      </svg>
+      <span style="color:#6B6860">Leaf + Circuit</span>
+    </div>
+  </div>
+  <p class="proposal-desc" style="color: #6B6860; margin-top: 24px;">Variantes icône d'app Android — 512×512 exportables. Coins arrondis 28px (Material adaptive icon).</p>
+</div>
+
+<!-- ============================================ -->
+<!-- COLOR PALETTE REFERENCE -->
+<!-- ============================================ -->
+<div class="proposal" style="background: #F2F0EA;">
+  <div class="proposal-label">Palette Référence</div>
+  <div class="logos-row">
+    <div class="logo-variant">
+      <div style="width:64px;height:64px;border-radius:12px;background:#C4622D;"></div>
+      <span style="color:#1A1916">#C4622D</span>
+      <span style="color:#6B6860;font-size:11px">Terracotta</span>
+    </div>
+    <div class="logo-variant">
+      <div style="width:64px;height:64px;border-radius:12px;background:#00D4FF;"></div>
+      <span style="color:#1A1916">#00D4FF</span>
+      <span style="color:#6B6860;font-size:11px">Arc Cyan</span>
+    </div>
+    <div class="logo-variant">
+      <div style="width:64px;height:64px;border-radius:12px;background:#1A1916;"></div>
+      <span style="color:#1A1916">#1A1916</span>
+      <span style="color:#6B6860;font-size:11px">Dark</span>
+    </div>
+    <div class="logo-variant">
+      <div style="width:64px;height:64px;border-radius:12px;background:#F2F0EA;border:1px solid #E0DED6;"></div>
+      <span style="color:#1A1916">#F2F0EA</span>
+      <span style="color:#6B6860;font-size:11px">Warm Beige</span>
+    </div>
+    <div class="logo-variant">
+      <div style="width:64px;height:64px;border-radius:12px;background:#6B6860;"></div>
+      <span style="color:#1A1916">#6B6860</span>
+      <span style="color:#6B6860;font-size:11px">Secondary</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

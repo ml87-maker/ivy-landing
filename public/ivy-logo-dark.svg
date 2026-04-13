@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Ivy Logo — Dark variant (white/light elements for dark backgrounds) -->
+  
+  <!-- Arc Reactor Icon centered -->
+  <g transform="translate(256, 240)">
+    <!-- Outer ring -->
+    <circle cx="0" cy="0" r="120" fill="none" stroke="#C4622D" stroke-width="10"/>
+    <!-- Inner ring -->
+    <circle cx="0" cy="0" r="86" fill="none" stroke="#C4622D" stroke-width="5" opacity="0.5"/>
+    <!-- Cyan circle -->
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#00D4FF" stroke-width="5"/>
+    <!-- Center dot -->
+    <circle cx="0" cy="0" r="18" fill="#00D4FF"/>
+    <!-- Segments -->
+    <line x1="0" y1="-120" x2="0" y2="-86" stroke="#C4622D" stroke-width="7"/>
+    <line x1="103.9" y1="60" x2="74.5" y2="43" stroke="#C4622D" stroke-width="7"/>
+    <line x1="-103.9" y1="60" x2="-74.5" y2="43" stroke="#C4622D" stroke-width="7"/>
+  </g>
+  
+  <!-- Brand text -->
+  <text x="256" y="440" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="700" fill="#FAFAF7" letter-spacing="2">Ivy</text>
+</svg>

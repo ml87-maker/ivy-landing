@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Ivy favicon — Arc Reactor -->
+  <rect width="32" height="32" rx="7" fill="#1A1916"/>
+  <g transform="translate(16, 14)">
+    <circle cx="0" cy="0" r="9" fill="none" stroke="#C4622D" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="6.5" fill="none" stroke="#C4622D" stroke-width="0.6" opacity="0.5"/>
+    <circle cx="0" cy="0" r="4" fill="none" stroke="#00D4FF" stroke-width="0.8"/>
+    <circle cx="0" cy="0" r="1.5" fill="#00D4FF"/>
+  </g>
+</svg>

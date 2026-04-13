@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <radialGradient id="f1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD54F">
+        <animate attributeName="stop-color" values="#FFD54F;#FFFFFF;#FFD54F" dur="0.3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="35%" stop-color="#FF6B35" stop-opacity="0.9">
+        <animate attributeName="stop-opacity" values="0.9;0.6;0.9" dur="0.25s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="70%" stop-color="#E84420" stop-opacity="0.5">
+        <animate attributeName="stop-opacity" values="0.5;0.3;0.5" dur="0.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8E1A1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1">
+        <animate attributeName="stop-opacity" values="1;0.7;1" dur="0.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="40%" stop-color="#FFD54F" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer fire ring -->
+  <circle cx="16" cy="16" r="14" fill="none" stroke="#E84420" stroke-width="2.5" opacity="0.8">
+    <animate attributeName="r" values="13;15;13" dur="0.3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.4;0.8" dur="0.25s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Mid fire ring -->
+  <circle cx="16" cy="16" r="10" fill="none" stroke="#FF6B35" stroke-width="1.8" opacity="0.9">
+    <animate attributeName="r" values="9;11;9" dur="0.25s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Inner fire ring -->
+  <circle cx="16" cy="16" r="7" fill="none" stroke="#FFD54F" stroke-width="1.2" opacity="1">
+    <animate attributeName="r" values="6;8;6" dur="0.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Glow burst -->
+  <circle cx="16" cy="16" r="16" fill="url(#f1)">
+    <animate attributeName="r" values="14;16;14" dur="0.3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Core -->
+  <circle cx="16" cy="16" r="3" fill="url(#f2)">
+    <animate attributeName="r" values="2;4;2" dur="0.15s" repeatCount="indefinite"/>
+  </circle>
+</svg>
